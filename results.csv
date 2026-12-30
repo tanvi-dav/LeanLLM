@@ -1,0 +1,6 @@
+Router,Correct routing,Handled locally,Quality vs large,Hard prompts missed,"Cost per 1,000 prompts (£)","Energy per 1,000 prompts (Wh)",Avg response time (s)
+All to large model,0.2625,0.0,1.0,0,0.39016721249999997,240.00000000000006,0.850625
+All to small model,0.7375,1.0,0.7375,21,0.0,76.81944444444444,13.827499999999997
+Rules-based router,0.7,0.6875,0.875,10,0.220339275,113.86805555555557,7.34525
+General LLM as router,0.8,0.8625,0.8375,13,0.20758334999999997,328.03055555555557,10.418125
+LeanLLM ML router,0.5875,0.7,0.8125,15,0.16849413749999997,116.93263888888887,8.375
