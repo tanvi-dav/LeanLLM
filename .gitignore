@@ -1,0 +1,11 @@
+# Secrets: never commit
+keys.txt
+.env
+# Python
+.venv/
+__pycache__/
+*.pyc
+# Trained model (pickle files can run code; regenerate with evaluate.py)
+*.pkl
+# Mac
+.DS_Store
